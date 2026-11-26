@@ -1,0 +1,23 @@
+STATUS: Player[Harry Potter] @ (12,9) HP=0
+
+NEPRIJATELJI (5):
+  MeleeEnemy[Goblin] @ (12,5) DMG=20 HP=60
+  MeleeEnemy[Orc] @ (100,100) DMG=30 HP=80
+  BossEnemy[Orc Shaman] @ (18,4) DMG=35x2 HP=70
+  MeleeEnemy[Skeleton Archer] @ (10,6) DMG=15 HP=50
+  BossEnemy[Lich Lord] @ (200,150) DMG=40x2 HP=100
+
+U KOLIZIJI SA IGRACEM (3):
+  Goblin
+  Orc Shaman
+  Skeleton Archer
+
+LOG:
+  Dodat neprijatelj: Goblin
+  Dodat neprijatelj: Orc
+  Dodat neprijatelj: Orc Shaman
+  Dodat neprijatelj: Skeleton Archer
+  Dodat neprijatelj: Lich Lord
+  Goblin napada Harry Potter za 20 stete -> HP=70
+  Orc Shaman napada Harry Potter za 70 stete -> HP=0
+  Igrac Harry Potter je porazen.
